@@ -6,11 +6,22 @@ public class Main {
         Motocikl m2 = new Motocikl("Kawasaki", 120, "jos brzi");
 
         //System.out.println(a1.prikaziPodatke() + a2.prikaziPodatke() + m1.prikaziPodatke() + m2.prikaziPodatke());
-        System.out.println(a1.prikaziPodatke());
+        //System.out.println(a1.prikaziPodatke());
 
-        a1.ubrzaj(10);
+        //a1.ubrzaj(10);
 
-        System.out.println(a1.prikaziPodatke());
+        //System.out.println(a1.prikaziPodatke());
+
+        Vozila[] poljeVozila = new Vozila[4];
+        poljeVozila[0] = a1;
+        poljeVozila[1] = a2;
+        poljeVozila[2] = m1;
+        poljeVozila[3] = m2;
+
+        for(Vozila i : poljeVozila) {
+            i.ubrzaj(10);
+            System.out.println(i.prikaziPodatke());
+        }
 
     }
 }
