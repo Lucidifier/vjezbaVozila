@@ -1,4 +1,4 @@
-public abstract class Vozila {
+public abstract class Vozila implements ubrzanje {
     private String marka;
     private double brzina;
 
@@ -24,4 +24,9 @@ public abstract class Vozila {
     }
 
     public abstract String prikaziPodatke();
+
+    @Override
+    public double ubrzaj(double dodanaBrzina) {
+        return this.brzina + dodanaBrzina;
+    }
 }
