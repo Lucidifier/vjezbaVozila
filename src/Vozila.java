@@ -27,6 +27,6 @@ public abstract class Vozila implements ubrzanje {
 
     @Override
     public double ubrzaj(double dodanaBrzina) {
-        return this.brzina + dodanaBrzina;
+        return this.brzina += dodanaBrzina;
     }
 }
