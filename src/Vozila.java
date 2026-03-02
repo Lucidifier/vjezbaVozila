@@ -23,5 +23,5 @@ public abstract class Vozila {
         this.brzina = brzina;
     }
 
-    public abstract String ispis();
+    public abstract String prikaziPodatke();
 }
